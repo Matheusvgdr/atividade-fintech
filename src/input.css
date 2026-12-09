@@ -1,0 +1,27 @@
+@import "tailwindcss" source(none);
+@source "../index.html";
+
+/* Identidade visual do Sakiyomi */
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --color-marinho: #0b1a33;
+}
+
+@layer components {
+  .nav-link {
+    @apply flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition-colors hover:bg-white/10 hover:text-white;
+  }
+  .nav-link[aria-current="page"] {
+    @apply bg-blue-600 text-white;
+  }
+  .nav-link:hover img,
+  .nav-link[aria-current="page"] img {
+    @apply brightness-0 invert;
+  }
+  .card-resumo {
+    @apply rounded-xl border p-4;
+  }
+  .painel {
+    @apply min-w-0 rounded-xl border border-slate-200 bg-white p-4 shadow-xs sm:p-5;
+  }
+}

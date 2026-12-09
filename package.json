@@ -1,0 +1,14 @@
+{
+  "name": "sakiyomi-fintech",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dashboard financeiro do projeto Sakiyomi",
+  "scripts": {
+    "build": "tailwindcss -i src/input.css -o css/style.css",
+    "dev": "tailwindcss -i src/input.css -o css/style.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
